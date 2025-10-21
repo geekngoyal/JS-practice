@@ -1,0 +1,11 @@
+.tick-icon {
+  margin-left: 8px;
+  opacity: 0;
+  transition: opacity 0.2s;
+  cursor: pointer;
+  color: green;
+  font-size: 1.2em;
+}
+.tick-icon:hover {
+  opacity: 1;
+}
